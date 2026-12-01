@@ -16,9 +16,9 @@
 ## Batch Generation
 
 Generate one to three barcodes in a single request with the Generate API and
-`BatchGenerateRequest`. Choose `Zip` (the default), `Tar` or `TarGzip`
-for the returned binary archive. Each item contains generation parameters and an optional
-file name; the image format is independent of the file extension.
+`BatchGenerateRequest`. Choose `BatchArchiveFormat.ZIP` (the default), `BatchArchiveFormat.TAR`
+or `BatchArchiveFormat.TARGZIP` for the returned binary archive. Each item contains generation parameters
+and an optional file name; the image format is independent of the file extension.
 
 [Save a batch as a ZIP archive](snippets/generate/batch/generate_batch.py).
 
