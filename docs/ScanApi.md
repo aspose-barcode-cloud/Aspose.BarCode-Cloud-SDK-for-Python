@@ -16,7 +16,6 @@ Scan a barcode from a file on an Internet server using a GET request with a quer
 
 ### Example
 ```python
-import time
 import aspose_barcode_cloud
 from aspose_barcode_cloud.rest import ApiException
 from pprint import pprint
@@ -64,7 +63,6 @@ Scan a barcode from a file in the request body using a POST request with a JSON 
 
 ### Example
 ```python
-import time
 import aspose_barcode_cloud
 from aspose_barcode_cloud.rest import ApiException
 from pprint import pprint
@@ -112,7 +110,6 @@ Scan a barcode from a file in the request body using a POST request with a multi
 
 ### Example
 ```python
-import time
 import aspose_barcode_cloud
 from aspose_barcode_cloud.rest import ApiException
 from pprint import pprint

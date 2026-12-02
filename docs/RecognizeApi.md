@@ -16,7 +16,6 @@ Recognize a barcode from a file on an Internet server using a GET request with a
 
 ### Example
 ```python
-import time
 import aspose_barcode_cloud
 from aspose_barcode_cloud.rest import ApiException
 from pprint import pprint
@@ -26,10 +25,10 @@ configuration = aspose_barcode_cloud.Configuration(access_token="YOUR_ACCESS_TOK
 
 # create an instance of the API class
 api_instance = aspose_barcode_cloud.RecognizeApi(aspose_barcode_cloud.ApiClient(configuration))
-barcode_type = aspose_barcode_cloud.DecodeBarcodeType() # DecodeBarcodeType | Type of barcode to recognize.
+barcode_type = aspose_barcode_cloud.DecodeBarcodeType.MOSTCOMMONLYUSED # DecodeBarcodeType | Type of barcode to recognize.
 file_url = 'file_url_example' # str | URL to the barcode image.
-recognition_mode = aspose_barcode_cloud.RecognitionMode() # RecognitionMode | Recognition mode. (optional)
-recognition_image_kind = aspose_barcode_cloud.RecognitionImageKind() # RecognitionImageKind | Image kind for recognition. (optional)
+recognition_mode = aspose_barcode_cloud.RecognitionMode.FAST # RecognitionMode | Recognition mode. (optional)
+recognition_image_kind = aspose_barcode_cloud.RecognitionImageKind.PHOTO # RecognitionImageKind | Image kind for recognition. (optional)
 
 try:
     # Recognize a barcode from a file on an Internet server using a GET request with a query string parameter. For recognizing files from your hard drive, use `recognize-body` or `recognize-multipart` endpoints instead.
@@ -43,10 +42,10 @@ except ApiException as e:
 
 Name | Type | Description  | Notes
 ---- | ---- | ------------ | -----
- **barcode_type** | [**DecodeBarcodeType**](.md)| Type of barcode to recognize. | 
+ **barcode_type** | [**DecodeBarcodeType**](DecodeBarcodeType.md)| Type of barcode to recognize. | 
  **file_url** | **str**| URL to the barcode image. | 
- **recognition_mode** | [**RecognitionMode**](.md)| Recognition mode. | [optional] 
- **recognition_image_kind** | [**RecognitionImageKind**](.md)| Image kind for recognition. | [optional] 
+ **recognition_mode** | [**RecognitionMode**](RecognitionMode.md)| Recognition mode. | [optional] 
+ **recognition_image_kind** | [**RecognitionImageKind**](RecognitionImageKind.md)| Image kind for recognition. | [optional] 
 
 ### Return type
 
@@ -70,7 +69,6 @@ Recognize a barcode from a file in the request body using a POST request with JS
 
 ### Example
 ```python
-import time
 import aspose_barcode_cloud
 from aspose_barcode_cloud.rest import ApiException
 from pprint import pprint
@@ -118,7 +116,6 @@ Recognize a barcode from a file in the request body using a POST request with mu
 
 ### Example
 ```python
-import time
 import aspose_barcode_cloud
 from aspose_barcode_cloud.rest import ApiException
 from pprint import pprint
@@ -128,10 +125,10 @@ configuration = aspose_barcode_cloud.Configuration(access_token="YOUR_ACCESS_TOK
 
 # create an instance of the API class
 api_instance = aspose_barcode_cloud.RecognizeApi(aspose_barcode_cloud.ApiClient(configuration))
-barcode_type = aspose_barcode_cloud.DecodeBarcodeType() # DecodeBarcodeType | See https://reference.aspose.com/barcode/net/aspose.barcode.barcoderecognition/decodetype/
+barcode_type = aspose_barcode_cloud.DecodeBarcodeType.MOSTCOMMONLYUSED # DecodeBarcodeType | See https://reference.aspose.com/barcode/net/aspose.barcode.barcoderecognition/decodetype/
 file = None # bytearray | Barcode image file.
-recognition_mode = aspose_barcode_cloud.RecognitionMode() # RecognitionMode | Recognition mode. (optional)
-recognition_image_kind = aspose_barcode_cloud.RecognitionImageKind() # RecognitionImageKind | Image kind for recognition. (optional)
+recognition_mode = aspose_barcode_cloud.RecognitionMode.FAST # RecognitionMode | Recognition mode. (optional)
+recognition_image_kind = aspose_barcode_cloud.RecognitionImageKind.PHOTO # RecognitionImageKind | Image kind for recognition. (optional)
 
 try:
     # Recognize a barcode from a file in the request body using a POST request with multipart form parameters.
